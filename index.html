@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 Drill 2</title>
+</head>
+<body>
+<style>
+    body{
+background-color: rgb(48, 48, 173);
+    }
+    </style>
+
+<h1>HEAT INDEX CHECKER</h1>
+
+<button class="btn btn-info">Check</button>
+    <script>
+        function checkHI(){
+            var temp = document.getElementById("").value;
+            var humid;
+            var HeatIndex;
+
+            var status = "";
+
+            switch(true){
+                case (HeatIndex <= 7): //compare
+                statue = "Comfortable / Cool";
+                break;
+
+                default:
+                    status = "";
+
+            }
+            alert(HeatIndex.toFixed(1) + "\n" + status);
+        }
+    </script>
+</body>
+</html>
