@@ -47,15 +47,31 @@ text-align: center;
     
     <script>
         function checkHI(){
-            var temp = document.getElementById("").value;
-            var humid;
-            var HeatIndex;
+            var temp = document.getElementById("temp").value;
+            var humid = document.getElementById("humid").value;
+            var HeatIndex = temp + (0.33 * humid) - 4;
 
             var status = "";
 
             switch(true){
-                case (HeatIndex <= 7): //compare
+                case (HeatIndex <= 27): //compare
                 statue = "Comfortable / Cool";
+                break;
+
+                case (HeatIndex <= 32): //compare
+                statue = "Warm";
+                break;
+
+                case (HeatIndex <= 41): //compare
+                statue = "Hot";
+                break;
+
+                case (HeatIndex <= 41): //compare
+                statue = "Caution";
+                break;
+
+                case (HeatIndex <= 42): //compare
+                statue = "Danger";
                 break;
 
                 default:
