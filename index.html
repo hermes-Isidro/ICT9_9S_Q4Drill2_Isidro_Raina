@@ -9,12 +9,42 @@
 <style>
     body{
 background-color: rgb(48, 48, 173);
+padding: 10px;
+text-align: center;
     }
     </style>
 
 <h1>HEAT INDEX CHECKER</h1>
 
-<button class="btn btn-info">Check</button>
+
+<details class="ontoggle">
+        <summary>Instructions:</summary>
+        <p id="instruct" class="text-center">Type a number on each </p>
+    </details>
+<div class="container-fluid bg-dark">
+        <h1 class="text-center text-light fst-italic" id="head1"></h1>
+    </div>
+    <br>
+<div style="color: rgb(0, 2, 68);">
+    <br>
+
+<form action="#">
+    <h2>Degree in C°</h2>
+    <label for="num1">Enter first number:</label>
+    <br>
+    <input type="number" id="num1" class="form-control" placeholder="Number" required>
+
+      <h2>humidity in %</h2>
+    <label for="num2">Enter second number:</label>
+    <br>
+    <input type="number" id="num2" class="form-control" placeholder="Number" required>
+
+<div>
+    <button class="btn btn-info">Check</button>
+
+    </div>
+
+    
     <script>
         function checkHI(){
             var temp = document.getElementById("").value;
